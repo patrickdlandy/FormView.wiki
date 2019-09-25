@@ -25,3 +25,12 @@ forms
 
 elements
 
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| form_id     | integer   | not null, indexed, foreign key |
+| body        | string    | not null                       |
+| order       | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
