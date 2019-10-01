@@ -2,5 +2,10 @@
 
 users
 
-* GET /api/users - Retrieve user table 
+* GET /api/users - Retrieve list of user (possibly not needed)
 * POST /api/users
+
+session
+
+* POST /api/session - log in 
+* DELETE /api/session - log out
