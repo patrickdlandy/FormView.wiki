@@ -8,5 +8,5 @@ users
 
 session
 
-* POST /api/sessions - log in 
-* DELETE /api/sessions/:id - log out
+* POST /api/session - log in 
+* DELETE /api/session - log out
