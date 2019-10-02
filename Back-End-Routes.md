@@ -3,7 +3,7 @@
 users
 
 * GET /api/users - Retrieve list of user (possibly not needed)
-* POST /api/users
+* POST /api/users - Create user
 
 session
 
