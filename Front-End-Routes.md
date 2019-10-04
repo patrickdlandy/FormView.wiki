@@ -9,8 +9,8 @@ React components on the single-page app are organized in this structure:
 The following routes will each render a main component from the app file:
 
 * /
-* * Splash
+  * Splash
 * /login
-* * LoginForm
+  * LoginForm
 * /signup
-* * SignupForm
+  * SignupForm
