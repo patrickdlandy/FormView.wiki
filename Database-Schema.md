@@ -36,7 +36,7 @@ A form element belongs to a form. The body contains a question to the user takin
 | form_id     | integer   | not null, indexed, foreign key |
 | body        | string    | not null                       |
 | order       | integer   | not null                       |
-| type        | string    | not null                       |
+| element_type| string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -51,7 +51,7 @@ An option belongs to a form element. For example, a multiple choice question ele
 | element_id  | integer   | not null, indexed, foreign key |
 | body        | string    | not null                       |
 | order       | integer   | not null                       |
-| type        | string    | not null                       |
+| option_type | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
