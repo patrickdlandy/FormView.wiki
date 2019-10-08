@@ -9,35 +9,26 @@ Sample FormView State:
         username: "climatewarrior2003",
         authored_form_ids: [1, 2]
       }
-      2: {
-        id: 2,
-        username: "vprakash",
-        authored_form_ids: [3]
-      }
-      3: {
-        id: 3,
-        username: "ewarren@w4p.org"
-      }
     }
     forms: {
       1: {
         id: 1,
         name: "Greta's Climate Survey",
-        body: "Please answer the following multiple choice questions:"
+        description: "Please answer the following multiple choice questions:"
         author_id: 1,
         form_element_ids: [1, 2]
       }
       2: {
         id: 2,
         name: "Varshini's Climate Survey",
-        body: "Please answer the following multiple choice questions:"
+        description: "Please answer the following multiple choice questions:"
         author_id: 2,
         form_element_ids: [3]
       }
       3: {
         id: 3,
         name: "Dummy Survey",
-        body: "Please answer the following multiple choice questions:"
+        description: "Please answer the following multiple choice questions:"
         author_id: 3,
         form_element_ids: []
       }
