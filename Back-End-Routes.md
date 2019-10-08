@@ -10,3 +10,7 @@ session
 
 * POST /api/session - log in 
 * DELETE /api/session - log out
+
+forms
+
+* GET /api/forms/:id - fetch form
