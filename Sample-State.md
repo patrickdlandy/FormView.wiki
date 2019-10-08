@@ -15,22 +15,15 @@ Sample FormView State:
         id: 1,
         name: "Greta's Climate Survey",
         description: "Please answer the following multiple choice questions:"
-        author_id: 1,
+        user_id: 1,
         form_element_ids: [1, 2]
       }
       2: {
         id: 2,
         name: "Varshini's Climate Survey",
         description: "Please answer the following multiple choice questions:"
-        author_id: 2,
+        user_id: 2,
         form_element_ids: [3]
-      }
-      3: {
-        id: 3,
-        name: "Dummy Survey",
-        description: "Please answer the following multiple choice questions:"
-        author_id: 3,
-        form_element_ids: []
       }
     }
     elements: {
