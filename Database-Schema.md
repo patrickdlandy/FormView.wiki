@@ -1,6 +1,8 @@
 # Database Schema
 
-Users:
+## Users:
+
+Each record in the users table corresponds to a user of the site. The user's password is never stored in the table (only a session token and a hash output of the salted password).
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -27,7 +29,7 @@ A form belongs to a user, the creator of the form. A form has many elements.
 
 Elements:
 
-A form element belongs to a form. The body contains a question to the user taking the survey. The type indicates whether the element is multiple choice, drop-down, etc. A form element has many options.
+A form element belongs to a form. The body contains a question to the user taking the survey. The element type indicates whether the element is multiple choice, drop-down, etc. A form element has many options.
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -55,7 +57,7 @@ An option belongs to a form element. For example, a multiple choice question ele
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-Responses:
+Responses: (To be implemented)
 
 A response represents the selection of an option on a form element by a user taking the survey. A response belongs to a user and an option.
 
@@ -67,6 +69,6 @@ A response represents the selection of an option on a form element by a user tak
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-Submissions:
+Submissions: (To be implemented)
 
 A submission represents the selection of a response.
