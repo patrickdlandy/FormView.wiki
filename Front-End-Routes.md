@@ -2,15 +2,18 @@ React components on the single-page app are organized in this structure:
 
 * Root
   * App
-    * NavBar
     * Main Component
-    * Footer
+ 
 
 The following routes will each render a main component from the app file:
 
 * /
-  * Splash
-* /login
+  * Splash or Form Index (conditional based on login)
+* /login (Auth Route)
   * LoginForm
-* /signup
+* /signup (Auth Route)
   * SignupForm
+* /forms/:formId
+  * FormShow (Protected Route)
+* /new
+  * FormCreate (Protected Route)
