@@ -23,10 +23,14 @@ Sample FormView State:
         description: "Please answer the following multiple choice questions:"
         user_id: 1
       }
+    options: {}
+    elements: {}
     }
     errors: {
       forms: ["Description can't be blank"]
       session: []
+      options: []
+      elements: []
     }
     session: {
       id: 23
