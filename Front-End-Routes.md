@@ -17,3 +17,5 @@ The following routes will each render a main component from the app file:
   * FormShow (Protected Route)
 * /new
   * FormCreate (Protected Route)
+* /edit/:formId
+  * FormEdit (Protected Route)
